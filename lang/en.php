@@ -32,7 +32,7 @@ return [
     'lk_confirm_delete'            => 'Really delete this class? Assigned leagues remain but lose the assignment.',
     'lk_no_seasons_yet'            => 'No season assigned yet.',
     'lk_btn_unassign'              => 'Remove',
-    'lk_copy_id'                   => 'Click to copy – needed for addon/rekorde/lmo-rekorde.php?rk_klasse=...',
+    'lk_copy_id'                   => 'Click to copy – needed for addon-run.php?addon=liga-klassen-rekorde&file=lmo-rekorde.php&rk_klasse=...',
     'lk_unassigned_heading'        => 'Leagues without a class',
     'lk_unassigned_empty'          => 'All leagues are assigned to a class.',
     'lk_select_klasse'             => '– select class –',

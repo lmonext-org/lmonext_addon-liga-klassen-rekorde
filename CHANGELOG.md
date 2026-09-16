@@ -15,6 +15,16 @@ Stammt aus einem separaten Chat/Session (Konzeptdiskussion 17.08.2026, siehe
 lmonext_liga_klassen_konzept.md) und wurde nachträglich für den Addon-Manager
 verpackt, ohne die 1.9.1-beta-Core-Dateien anzufassen.
 
+## Version 1.7.2 (Dokumentations-Bugfix)
+
+- Bugfix (siehe ewige-tabelle CHANGELOG.md 1.3.2 fuer den vollstaendigen
+  Hintergrund zur systematischen Pruefung): iframe-Hinweis im Datei-Kopf
+  UND der Tooltip-Text lk_copy_id (lang/de.php + lang/en.php) zeigten
+  einen direkten, durch addon/.htaccess gesperrten Pfad
+  (addon/rekorde/lmo-rekorde.php?...). Beide Stellen korrigiert auf
+  addon-run.php?addon=liga-klassen-rekorde&file=lmo-rekorde.php&... - die
+  Standalone-Erkennung selbst war bereits korrekt.
+
 ## Version 1.7.1 (KRITISCHER Bugfix)
 
 - KRITISCHER Bugfix (gemeldet: "Sicherheitsprüfung fehlgeschlagen: die Datei 'lmo-rekorde.php' enthält keinen gültigen PHP-Code. Installation abgelehnt."): beim Einfügen der neuen Helper-Funktionen (rkBuildTeamNameDirectory()/rkPickName()/rkTeamLogoImg()/rkTeamCell()) in Version 1.7.0 wurde versehentlich die öffnende Docblock-Zeile "/**" des direkt folgenden rkMeisterliste()-Kommentars mit entfernt - der Rest des Kommentartexts stand dadurch außerhalb jedes gültigen PHP-Konstrukts, was zu einem echten Parse-Fehler führte (von PHP selbst als "unexpected token '*'" erkannt, nicht nur ein Stilproblem). Ein reiner Klammern-Zähl-Check hatte das nicht erkannt, da die Gesamtzahl der Klammern unverändert blieb - ab sofort wird zusätzlich der tatsächliche PHP-Parser (php -l) zur Verifikation herangezogen. Alle Dateien dieses Pakets damit erneut geprüft: keine Syntaxfehler.

@@ -32,7 +32,7 @@ return [
     'lk_confirm_delete'            => 'Klasse wirklich löschen? Zugeordnete Ligen bleiben erhalten, verlieren aber die Zuordnung.',
     'lk_no_seasons_yet'            => 'Noch keine Saison zugeordnet.',
     'lk_btn_unassign'              => 'Entfernen',
-    'lk_copy_id'                   => 'Klick zum Kopieren – wird für addon/rekorde/lmo-rekorde.php?rk_klasse=... benötigt',
+    'lk_copy_id'                   => 'Klick zum Kopieren – wird für addon-run.php?addon=liga-klassen-rekorde&file=lmo-rekorde.php&rk_klasse=... benötigt',
     'lk_unassigned_heading'        => 'Ligen ohne Klasse',
     'lk_unassigned_empty'          => 'Alle Ligen sind einer Klasse zugeordnet.',
     'lk_select_klasse'             => '– Klasse wählen –',
