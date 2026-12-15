@@ -2,7 +2,7 @@
 /**
  * Project: LMOnext
  * Filename: addon/liga-klassen-rekorde/lmo-rekorde.php
- * Fileversion: 1.14.2
+ * Fileversion: 1.14.3
  *
  * PHP version 8.2
  *
@@ -17,7 +17,7 @@
  *
  *   <?php
  *   $rk_klasse = 12;   // Liga-Klassen-ID (Pflicht, siehe Administrator → Liga-Klassen)
- *   include('/PfadZuLMOnext/addon/rekorde/lmo-rekorde.php');
+ *   include('/PfadZuLMOnext/addon/liga-klassen-rekorde/lmo-rekorde.php');
  *
  * Variante 2 – per IFrame (über den zentralen Standalone-Controller, siehe
  * addon-run.php im Projekt-Root - direkte Aufrufe der .php-Datei sind aus
@@ -33,7 +33,7 @@
  *   rk_view     "meister" (Standard) oder "rekorde".
  *   rk_limit    Optional: Anzahl Einträge je Rekordliste (Standard: 10).
  *   rk_template Template-Name ohne Endung (Standard: "standard"), Datei
- *               muss unter /template/addon/rekorde/{name}.tpl.php liegen.
+ *               muss unter /addon/liga-klassen-rekorde/templates/{name}.tpl.php liegen.
  *
  * ── Funktionsweise ────────────────────────────────────────────────────────────
  *
@@ -55,7 +55,7 @@
  *   zwischenzeitlichen Saison der Klasse nicht mit, z.B. wegen Abstiegs,
  *   wird die Serie dort unterbrochen statt fälschlich durchgezählt). Alles
  *   wird bei jedem Aufruf per SQL/PHP live berechnet, keine eigene
- *   Cache-Tabelle (analog zur "Ewigen Tabelle", siehe addon/ewige/).
+ *   Cache-Tabelle (analog zur "Ewigen Tabelle", siehe addon/ewige-tabelle/).
  *
  * Saison-Anzeige (z.B. beim "Zeitraum" einer Siegesserie): nutzt bevorzugt
  * das gepflegte liga.saison-Feld (siehe Administrator → Liga-Einstellungen

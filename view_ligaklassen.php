@@ -2,7 +2,7 @@
 /**
  * Project: LMOnext
  * Filename: addon/liga-klassen-rekorde/view_ligaklassen.php
- * Fileversion: 1.3.0
+ * Fileversion: 1.3.1
  *
  * PHP version 8.2
  *
@@ -13,7 +13,7 @@
  *
  * View: Liga-Klassen - bündelt mehrere Saison-Instanzen derselben
  * Wettbewerbsserie (z.B. "Volleyball 3.Liga Nord Männer" über mehrere Jahre)
- * als Grundlage für Meisterliste/Rekordspiele (siehe addon/rekorde/) und
+ * als Grundlage für Meisterliste/Rekordspiele (siehe addon/liga-klassen-rekorde/) und
  * künftig Auf-/Absteiger. Beitrag: Konzeptdiskussion 17.08.2026, siehe
  * lmonext_liga_klassen_konzept.md.
  */

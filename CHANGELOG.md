@@ -15,6 +15,10 @@ Stammt aus einem separaten Chat/Session (Konzeptdiskussion 17.08.2026, siehe
 lmonext_liga_klassen_konzept.md) und wurde nachträglich für den Addon-Manager
 verpackt, ohne die 1.9.1-beta-Core-Dateien anzufassen.
 
+## Version 1.7.3
+
+- Kommentar-Korrektur (kein Funktionsunterschied): lmo-rekorde.php, handler_ligaklassen.php und view_ligaklassen.php nennen den tatsächlichen Ordnernamen "liga-klassen-rekorde" und den Template-Pfad addon/liga-klassen-rekorde/templates/. Vorher standen dort die alten Pfade addon/rekorde/ bzw. template/addon/rekorde/.
+
 ## Version 1.7.2 (Dokumentations-Bugfix)
 
 - Bugfix (siehe ewige-tabelle CHANGELOG.md 1.3.2 fuer den vollstaendigen

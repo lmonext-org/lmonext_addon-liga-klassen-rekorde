@@ -2,7 +2,7 @@
 /**
  * Project: LMOnext
  * Filename: addon/liga-klassen-rekorde/handler_ligaklassen.php
- * Fileversion: 1.4.0
+ * Fileversion: 1.4.1
  *
  * PHP version 8.2
  *
@@ -14,7 +14,7 @@
  * Liga-Klassen (Beitrag: Konzeptdiskussion 17.08.2026) - bündelt mehrere
  * Saison-Instanzen derselben Wettbewerbsserie (z.B. "Volleyball 3.Liga Nord
  * Männer" über mehrere Jahre) als Grundlage für Meisterliste/Rekordspiele
- * (siehe addon/rekorde/) und künftig Auf-/Absteiger.
+ * (siehe addon/liga-klassen-rekorde/) und künftig Auf-/Absteiger.
  *
  * Wird von AddonManager::bootAdmin() auf JEDER Admin-Seite geladen (solange
  * dieses Addon aktiv ist) - die eigentlichen POST-Aktionen unten prüfen
